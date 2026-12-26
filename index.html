@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Royal Bajar - Download App</title>
+<meta name="description" content="Download the Royal Bajar Android app.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="Logo.png">
+<link rel="preload" as="image" href="Logo.png">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1831530411401333');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel -->
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  min-height:100vh;min-height:100svh;
+  display:flex;flex-direction:column;
+  background:#fff;color:#14213d;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  -webkit-tap-highlight-color:transparent;
+}
+main{
+  flex:1;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  gap:44px;padding:40px 24px;
+}
+.logo{
+  display:block;width:min(60vw,240px);height:auto;max-height:45vh;
+  object-fit:contain;border-radius:28px;
+}
+.download{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  width:100%;max-width:340px;min-height:64px;padding:0 24px;
+  border-radius:14px;background:#1d3fbb;color:#fff;
+  font-size:20px;font-weight:700;text-decoration:none;
+  box-shadow:0 5px 0 #122a83;
+  transition:transform .1s,box-shadow .1s,background .2s;
+}
+.download:hover{background:#2348cf}
+.download:active{transform:translateY(5px);box-shadow:0 0 0 #122a83}
+.download svg{width:24px;height:24px;flex:none}
+.download .arrow{animation:drop 1.5s ease-in-out infinite}
+a:focus-visible{outline:3px solid #f2a900;outline-offset:4px}
+footer{
+  display:flex;justify-content:center;
+  padding:16px 24px calc(20px + env(safe-area-inset-bottom));
+}
+.ads{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 18px;border:1px solid #d5dbea;border-radius:10px;
+  color:#4a5672;font-size:13px;font-weight:600;text-decoration:none;
+}
+.ads i{width:8px;height:8px;border-radius:50%;background:#f2a900;animation:pulse 1.6s infinite}
+@keyframes drop{0%,100%{transform:translateY(-2px)}50%{transform:translateY(2px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,169,0,.55)}100%{box-shadow:0 0 0 9px rgba(242,169,0,0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1831530411401333&ev=PageView&noscript=1"></noscript>
+
+<main>
+  <img class="logo" src="Logo.png" alt="Royal Bajar">
+  <a class="download" id="downloadBtn" href="royal.apk" download="royal.apk">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path class="arrow" d="M12 4v11M7 10.5l5 5 5-5"/><path d="M4 20.5h16"/>
+    </svg>
+    Download App Now
+  </a>
+</main>
+
+<footer>
+  <a class="ads" href="https://t.me/srsagency" target="_blank" rel="noopener"><i></i>Ads by SRS Agency</a>
+</footer>
+
+<script>
+// Lead fires on the download click, once per page visit,
+// so repeated taps do not inflate the count. The download itself is never blocked.
+(function () {
+  var sent = false;
+  document.getElementById('downloadBtn').addEventListener('click', function () {
+    if (sent) return;
+    sent = true;
+    fbq('track', 'Lead', { content_name: 'Royal Bajar APK' });
+  });
+})();
+</script>
+</body>
+</html>
